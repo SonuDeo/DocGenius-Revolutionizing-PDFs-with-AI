@@ -25,7 +25,7 @@ This is make you understand how you may give instructions on setting up your pro
 1. Clone the repo
 
  ```
- git clone https://github.com/KalyanMurapaka45/DocGenius-Revolutionizing-PDFs-with-AI.git
+ git clone https://github.com/SonuDeo/DocGenius-Revolutionizing-PDFs-with-AI.git
  ```
  
  2. Install the required libraries
